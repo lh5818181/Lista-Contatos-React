@@ -1,4 +1,5 @@
 import React from 'react';
+import { X } from 'lucide-react';
 import {
   Dialog,
   DialogTrigger,
@@ -26,7 +27,9 @@ const ContactFormDialog: React.FC<Props> = ({ trigger }) => {
           </DialogDescription>
         </DialogHeader>
         <ContactForm />
-        <DialogClose className="dialog-close-button">×</DialogClose>
+        <DialogClose className="dialog-close-button" aria-label="Fechar">
+          <X size={20} />
+        </DialogClose>
       </DialogContent>
     </Dialog>
   );
